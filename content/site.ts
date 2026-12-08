@@ -138,8 +138,17 @@ export const projects: Project[] = [
 // (LinkedIn blocks automated reads, so these are inferred from the resume + search results).
 export const experience: Role[] = [
   {
-    id: "pvx-plus",
+    id: "opg",
     dates: "2026 — Present",
+    title: "QA Automation Engineer",
+    company: "Ontario Power Generation",
+    navLabel: "OPG",
+    companyUrl: "https://www.opg.com",
+    summary: "test automation for ontario's largest power generator",
+  },
+  {
+    id: "pvx-plus",
+    dates: "2026 — 2026",
     title: "Software Developer",
     company: "PVX Plus Technologies",
     navLabel: "PVX Plus",

@@ -144,6 +144,7 @@ export const experience: Role[] = [
     company: "Ontario Power Generation",
     navLabel: "OPG",
     companyUrl: "https://www.opg.com",
+    logo: { src: "/assets/logos/opg.png", width: 162, height: 102 },
     summary: "test automation for ontario's largest power generator",
   },
   {
